@@ -1,0 +1,9 @@
+# Rohdaten: zu groß für Git, siehe README
+data/
+*.csv
+*.pickle
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
